@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #111;
+}
+
+/* HERO */
+
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(255,0,90,0.6), rgba(0,120,255,0.6)),
+                url('img/angel.jpg') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 70px;
+    color: white;
+    font-weight: 800;
+    letter-spacing: 5px;
+}
+
+.hero h1 span {
+    opacity: 0.6;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 80px 10%;
+}
+
+.two-columns {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+.text {
+    flex: 1;
+}
+
+.text h2 {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.text .red {
+    color: #ff0055;
+}
+
+.text p {
+    margin: 20px 0;
+    color: #666;
+}
+
+button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 25px;
+    background: #ff0055;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.image {
+    flex: 1;
+    height: 300px;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+}
+
+.small-img {
+    background-image: url('img/matt.png');
+}
+
+.large-img {
+    height: 350px;
+    background-image: url('img/raptis.png');
+}
+
+/* SOUND VIBES */
+
+.sound-vibes {
+    height: 400px;
+    background: linear-gradient(rgba(255,0,90,0.6), rgba(0,120,255,0.6)),
+                url('img/wesley.png') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.sound-vibes .overlay {
+    color: white;
+}
+
+.sound-vibes h2 {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.sound-vibes p {
+    margin: 15px 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: linear-gradient(to right, #ff0055, #ff3366);
+    color: white;
+    padding: 40px 10%;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-columns h4 {
+    margin-bottom: 10px;
+}
